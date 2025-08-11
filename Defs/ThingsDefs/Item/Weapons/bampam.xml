@@ -4,7 +4,7 @@
     <!-- Example weapon: saw launcher -->
     <ThingDef ParentName="BaseHumanMakeableGun">
         <defName>BamPam_Shotgun</defName>
-        <label>BamPam Shotgun</label>
+        <label>bampam shotgun</label>
         <description>A heavy slug firing shotgun.  Huge stopping power.  Deadly at close range.</description>
         <graphicData>
             <texPath>Things/Item/Weapons/bampam</texPath>
@@ -27,12 +27,12 @@
         <li>
             <verbClass>Verb_Shoot</verbClass>
             <hasStandardCommand>true</hasStandardCommand>
-            <defaultProjectile>ExampleBullet_SawBlade</defaultProjectile>
-            <warmupTime>0.8</warmupTime>
-            <range>12.9</range>
-            <soundCast>ExampleWeapon_SawLauncher</soundCast>
+            <defaultProjectile>BamPam_Slug</defaultProjectile>
+            <warmupTime>0.54</warmupTime>
+            <range>18.9</range>
+            <soundCast>BamPam_ShotgunSound</soundCast>
             <soundCastTail>GunTail_Heavy</soundCastTail>
-            <muzzleFlashScale>1</muzzleFlashScale>
+            <muzzleFlashScale>2</muzzleFlashScale>
         </li>
     </verbs>
     <recipeMaker>
@@ -45,7 +45,8 @@
 
 
     <ThingDef ParentName="BaseBullet">
-        <label>Shotgun Slug</label>
+        <defName>BamPam_Slug</defName>
+        <label>BamPam Slug</label>
         <graphicData>
             <texPath>Things/Item/Weapons/bampam_slug</texPath>
             <graphicClass>Graphic_Single</graphicClass>
