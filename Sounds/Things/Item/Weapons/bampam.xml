@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <!-- Example weapon: saw launcher -->
+    <ThingDef ParentName="BaseHumanMakeableGun">
+        <defName>BamPam_Shotgun</defName>
+        <label>BamPam Shotgun</label>
+        <description>A heavy slug firing shotgun.  Huge stopping power.  Deadly at close range.</description>
+        <graphicData>
+            <texPath>Things/Item/Weapons/bampam</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <costList>
+            <Steel>80</Steel>
+            <ComponentIndustrial>2</ComponentIndustrial>
+        </costList>
+    <statBases>
+        <WorkToMake>15000</WorkToMake>
+        <Mass>5</Mass>
+        <AccuracyTouch>0.70</AccuracyTouch>
+        <AccuracyShort>0.80</AccuracyShort>
+        <AccuracyMedium>0.65</AccuracyMedium>
+        <AccuracyLong>0.50</AccuracyLong>
+        <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
+    </statBases>
+    <verbs>
+        <li>
+            <verbClass>Verb_Shoot</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <defaultProjectile>ExampleBullet_SawBlade</defaultProjectile>
+            <warmupTime>0.8</warmupTime>
+            <range>12.9</range>
+            <soundCast>ExampleWeapon_SawLauncher</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>1</muzzleFlashScale>
+        </li>
+    </verbs>
+    <recipeMaker>
+        <skillRequirements>
+            <Crafting>5</Crafting>
+        </skillRequirements>
+        <displayPriority>436</displayPriority>
+    </recipeMaker>
+    </ThingDef>
+
+
+    <ThingDef ParentName="BaseBullet">
+        <label>Shotgun Slug</label>
+        <graphicData>
+            <texPath>Things/Item/Weapons/bampam_slug</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile>
+            <damageDef>BamPam_Slug</damageDef>
+            <damageAmountBase>25</damageAmountBase>
+            <stoppingPower>3.8</stoppingPower>
+            <armorPenetrationBase>0.49</armorPenetrationBase>
+            <speed>75</speed>
+        </projectile>
+    </ThingDef>
+
+</Defs>
