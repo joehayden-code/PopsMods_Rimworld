@@ -2,9 +2,9 @@
 <ModMetaData>
     <name>Pop's Mods</name>
     <description>This is a collection of mods I made for me and the wife.  Almost all over powered.  Losing is fun, unless your winning.</description>
-    <author>sh0gun_of_harlem</author>
+    <author>Sh0gun_Of_Harlem</author>
     <supportedVersions>
         <li>1.6</li>
     </supportedVersions>
-    <packageId>sh0gun_of_harlem.popsmods</packageId>
+    <packageId>sh0gunofharlem.popsmods</packageId>
 </ModMetaData>

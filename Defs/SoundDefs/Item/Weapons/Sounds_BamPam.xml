@@ -35,4 +35,23 @@
 
     </SoundDef>
 
+        <!-- Example sound: saw launcher melee -->
+    <SoundDef>
+
+        <defName>bampam_interact</defName>
+        <context>MapOnly</context>
+        <subSounds>
+            <li>
+                <grains>
+                    <li Class="AudioGrain_Clip">
+                        <clipPath>Things/Item/Weapons/BamPam_rack</clipPath>
+                    </li>
+                </grains>
+                <volumeRange>45~50</volumeRange>
+                <pitchRange>0.8940217~1.084783</pitchRange>
+            </li>
+        </subSounds>
+
+    </SoundDef>
+
 </Defs>

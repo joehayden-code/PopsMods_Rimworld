@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <GeneCategoryDef>
+        <defName>PapasGenes</defName>
+        <label>Papas Genes</label>
+        <displayPriorityInXenotype>651</displayPriorityInXenotype>
+    </GeneCategoryDef>
+
+</Defs>

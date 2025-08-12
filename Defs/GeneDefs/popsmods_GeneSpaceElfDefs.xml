@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<GeneDef Name="PapaElfGeneBase" Abstract="True">
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<randomChosen>false</randomChosen>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<biostatArc>0</biostatArc>
+	</GeneDef>
+
+	<GeneDef Name="PapaElfGenePreset" ParentName="PapaElfGeneBase" Abstract="True">
+        <displayCategory>PapasGenes</displayCategory>
+	</GeneDef>
+
+    <GeneDef ParentName="PapaElfGenePreset">
+        <defName>Elven</defName>
+        <label>Elven</label>
+        <description>Space Elves</description>
+        <iconPath>UI/Icons/Genes/SpaceElf</iconPath>
+        <displayOrderInCategory>2</displayOrderInCategory>
+        <ignoreDarkness>true</ignoreDarkness>
+        <painFactor>0.9</painFactor>
+        <statOffsets>
+            <MoveSpeed>1.5</MoveSpeed>
+			<WorkSpeedGlobal>0.5</WorkSpeedGlobal>
+			<GeneralLaborSpeed>0.5</GeneralLaborSpeed>
+			<AimingDelayFactor>-.5</AimingDelayFactor>
+			<TrapSpringChance>-1</TrapSpringChance>
+			<ResearchSpeed>1</ResearchSpeed>
+            <GlobalLearningFactor>0.5</GlobalLearningFactor>
+            <PsychicSensitivity>1</PsychicSensitivity>
+            <MeditationFocusGain>5</MeditationFocusGain>
+            <PsychicEntropyRecoveryRate>10</PsychicEntropyRecoveryRate>
+            <PawnBeauty>2</PawnBeauty>
+            <ToxicResistance>0.25</ToxicResistance>
+            <VacuumResistance>0.25</VacuumResistance>
+            <VPE_PsyfocusCostFactor MayRequire="vanillaexpanded.vpsycastse">-0.5</VPE_PsyfocusCostFactor>
+            <VPE_PsychicEntropyMinimum MayRequire="vanillaexpanded.vpsycastse">-0.5</VPE_PsychicEntropyMinimum>
+        </statOffsets>
+        <statFactors>
+            <ImmunityGainSpeed>1.1</ImmunityGainSpeed>
+            <InjuryHealingFactor>1.5</InjuryHealingFactor>
+            <RestFallRateFactor>0.4</RestFallRateFactor>
+            <LifespanFactor>8</LifespanFactor>
+            <IncomingDamageFactor>0.9</IncomingDamageFactor>
+            <ShootingAccuracyFactor_Long>1.25</ShootingAccuracyFactor_Long>
+            <ShootingAccuracyFactor_Medium>1.5</ShootingAccuracyFactor_Medium>
+        </statFactors>
+        <capMods>
+            <li>
+                <capacity>Consciousness</capacity>
+                <offset>0.5</offset>
+            </li>
+            <li>
+				<capacity>Manipulation</capacity>
+				<offset>0.25</offset>
+			</li>
+			<li>
+				<capacity>Moving</capacity>
+				<offset>0.25</offset>
+			</li>
+        </capMods>
+    </GeneDef>
+
+</Defs>

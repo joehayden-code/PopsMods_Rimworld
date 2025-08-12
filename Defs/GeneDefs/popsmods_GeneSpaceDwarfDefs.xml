@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<GeneDef Name="PapaDwarfGeneBase" Abstract="True">
+		<canGenerateInGeneSet>false</canGenerateInGeneSet>
+		<randomChosen>false</randomChosen>
+		<biostatCpx>0</biostatCpx>
+		<biostatMet>0</biostatMet>
+		<biostatArc>0</biostatArc>
+	</GeneDef>
+
+	<GeneDef Name="PapaDwarfGenePreset" ParentName="PapaDwarfGeneBase" Abstract="True">
+        <displayCategory>PapasGenes</displayCategory>
+	</GeneDef>
+
+    <GeneDef ParentName="PapaDwarfGenePreset">
+        <defName>Dwarven</defName>
+        <label>Dwarven</label>
+        <description>Space Dwarves</description>
+        <iconPath>UI/Icons/Genes/SpaceDwarf</iconPath>
+        <displayOrderInCategory>2</displayOrderInCategory>
+        <ignoreDarkness>true</ignoreDarkness>
+        <painFactor>0.6</painFactor>
+		<geneClass>Gene_Clotting</geneClass>
+	    <foodPoisoningChanceFactor>0</foodPoisoningChanceFactor>
+        <statOffsets>
+			<MoveSpeed>0.25</MoveSpeed>
+			<WorkSpeedGlobal>0.5</WorkSpeedGlobal>
+			<GeneralLaborSpeed>0.5</GeneralLaborSpeed>
+			<ResearchSpeed>0.75</ResearchSpeed>
+			<GlobalLearningFactor>0.5</GlobalLearningFactor>
+			<PsychicSensitivity>-0.5</PsychicSensitivity>
+			<ToxicResistance>0.75</ToxicResistance>
+			<VacuumResistance>0.60</VacuumResistance>
+			<ComfyTemperatureMin>-15</ComfyTemperatureMin>
+			<ComfyTemperatureMax>15</ComfyTemperatureMax>
+			<CarryingCapacity>25</CarryingCapacity>
+			<MeleeDodgeChance>1</MeleeDodgeChance>
+        </statOffsets>
+		<makeImmuneTo>
+			<li>GutWorms</li>
+			<li>MuscleParasites</li>
+			<li>FibrousMechanites</li> 
+		</makeImmuneTo>
+        <statFactors>
+            <ImmunityGainSpeed>1.75</ImmunityGainSpeed>
+            <InjuryHealingFactor>2</InjuryHealingFactor>
+            <RestFallRateFactor>0.8</RestFallRateFactor>
+            <LifespanFactor>6</LifespanFactor>
+			<MeleeDamageFactor>1.75</MeleeDamageFactor>
+			<IncomingDamageFactor>0.7</IncomingDamageFactor>
+        </statFactors>
+        <capMods>
+            <li>
+                <capacity>Consciousness</capacity>
+                <offset>0.1</offset>
+            </li>
+            <li>
+				<capacity>Manipulation</capacity>
+				<offset>0.5</offset>
+			</li>
+			<li>
+				<capacity>Moving</capacity>
+				<offset>0.1</offset>
+			</li>
+        </capMods>
+    </GeneDef>
+
+</Defs>

@@ -7,7 +7,7 @@
 
         <!-- defNames must be unique across all mods -->
         <!-- It's generally recommended that you prefix it with your mod name to prevent mod collisions -->
-        <defName>BamPamDamage_Slug</defName>
+        <defName>BamPam_Slug</defName>
 
         <!-- This is the display name of the damage type. It should be lowercase unless it's a proper name -->
         <!-- Labels will get automatically capitalized by RimWorld's grammar resolver if necessary -->

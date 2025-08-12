@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-    <!-- Example weapon: saw launcher -->
     <ThingDef ParentName="BaseHumanMakeableGun">
         <defName>BamPam_Shotgun</defName>
         <label>bampam shotgun</label>
@@ -10,50 +9,53 @@
             <texPath>Things/Item/Weapons/bampam</texPath>
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
+        <soundInteract>bampam_interact</soundInteract>
         <costList>
             <Steel>80</Steel>
-            <ComponentIndustrial>2</ComponentIndustrial>
+            <ComponentIndustrial>6</ComponentIndustrial>
         </costList>
-    <statBases>
-        <WorkToMake>15000</WorkToMake>
-        <Mass>5</Mass>
-        <AccuracyTouch>0.70</AccuracyTouch>
-        <AccuracyShort>0.80</AccuracyShort>
-        <AccuracyMedium>0.65</AccuracyMedium>
-        <AccuracyLong>0.50</AccuracyLong>
-        <RangedWeapon_Cooldown>1</RangedWeapon_Cooldown>
-    </statBases>
-    <verbs>
-        <li>
-            <verbClass>Verb_Shoot</verbClass>
-            <hasStandardCommand>true</hasStandardCommand>
-            <defaultProjectile>BamPam_Slug</defaultProjectile>
-            <warmupTime>0.54</warmupTime>
-            <range>18.9</range>
-            <soundCast>BamPam_ShotgunSound</soundCast>
-            <soundCastTail>GunTail_Heavy</soundCastTail>
-            <muzzleFlashScale>2</muzzleFlashScale>
-        </li>
-    </verbs>
-    <recipeMaker>
-        <skillRequirements>
-            <Crafting>5</Crafting>
-        </skillRequirements>
-        <displayPriority>436</displayPriority>
-    </recipeMaker>
+        <statBases>
+            <WorkToMake>15000</WorkToMake>
+            <Mass>5</Mass>
+            <AccuracyTouch>0.85</AccuracyTouch>
+            <AccuracyShort>0.90</AccuracyShort>
+            <AccuracyMedium>0.80</AccuracyMedium>
+            <AccuracyLong>0.64</AccuracyLong>
+            <RangedWeapon_Cooldown>1.1</RangedWeapon_Cooldown>
+        </statBases>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>BamPam_Slug</defaultProjectile>
+                <warmupTime>0.75</warmupTime>
+                <range>18.9</range>
+                <burstShotCount>3</burstShotCount>
+                <soundCast>BamPam_ShotgunSound</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>
+            </li>
+        </verbs>
+        <recipeMaker>
+            <researchPrerequisite>GasOperation</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>6</Crafting>
+            </skillRequirements>
+            <displayPriority>436</displayPriority>
+        </recipeMaker>
     </ThingDef>
 
 
     <ThingDef ParentName="BaseBullet">
         <defName>BamPam_Slug</defName>
-        <label>BamPam Slug</label>
+        <label>bampam slug</label>
         <graphicData>
-            <texPath>Things/Item/Weapons/bampam_slug</texPath>
+            <texPath>Things/Projectile/BamPam_Slug</texPath>
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <projectile>
             <damageDef>BamPam_Slug</damageDef>
-            <damageAmountBase>25</damageAmountBase>
+            <damageAmountBase>27</damageAmountBase>
             <stoppingPower>3.8</stoppingPower>
             <armorPenetrationBase>0.49</armorPenetrationBase>
             <speed>75</speed>
