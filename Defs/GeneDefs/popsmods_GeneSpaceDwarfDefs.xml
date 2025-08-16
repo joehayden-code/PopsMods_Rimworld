@@ -22,19 +22,43 @@
         <painFactor>0.6</painFactor>
 		<geneClass>Gene_Clotting</geneClass>
 	    <foodPoisoningChanceFactor>0</foodPoisoningChanceFactor>
+		<addictionChanceFactor>-0.2</addictionChanceFactor>
         <statOffsets>
-			<MoveSpeed>0.25</MoveSpeed>
-			<WorkSpeedGlobal>0.5</WorkSpeedGlobal>
-			<GeneralLaborSpeed>0.5</GeneralLaborSpeed>
-			<ResearchSpeed>0.75</ResearchSpeed>
-			<GlobalLearningFactor>0.5</GlobalLearningFactor>
-			<PsychicSensitivity>-0.5</PsychicSensitivity>
-			<ToxicResistance>0.75</ToxicResistance>
-			<VacuumResistance>0.60</VacuumResistance>
-			<ComfyTemperatureMin>-15</ComfyTemperatureMin>
-			<ComfyTemperatureMax>15</ComfyTemperatureMax>
 			<CarryingCapacity>25</CarryingCapacity>
-			<MeleeDodgeChance>1</MeleeDodgeChance>
+			<CertaintyLossFactor>-0.5</CertaintyLossFactor>
+			<ComfyTemperatureMax>15</ComfyTemperatureMax>
+			<ComfyTemperatureMin>-15</ComfyTemperatureMin>
+			<ConstructionSpeed>0.25</ConstructionSpeed>
+			<DeepDrillingSpeed>0.5</DeepDrillingSpeed>
+			<DrugCookingSpeed>0.5</DrugCookingSpeed>
+			<DrugSellPriceImprovement>0.1</DrugSellPriceImprovement>
+			<EatingSpeed>0.1</EatingSpeed>
+			<GeneralLaborSpeed>0.5</GeneralLaborSpeed>
+			<GlobalLearningFactor>0.05</GlobalLearningFactor>
+			<ImmunityGainSpeed>0.1</ImmunityGainSpeed>
+			<IncomingDamageFactor>-0.2</IncomingDamageFactor>
+			<LearningRateFactor>0.05</LearningRateFactor>
+			<LifespanFactor>9</LifespanFactor>
+			<MeleeCooldownFactor>1.0</MeleeCooldownFactor>
+			<MeleeDamageFactor>1.0</MeleeDamageFactor>
+			<MeleeDodgeChance>3</MeleeDodgeChance>
+			<MeleeHitChance>1.0</MeleeHitChance>
+			<MentalBreakThreshold>-0.1</MentalBreakThreshold>
+			<MiningSpeed>0.5</MiningSpeed>
+			<MiningYield>0.5</MiningYield>
+			<MoveSpeed>1.0</MoveSpeed>
+			<PsychicSensitivity>-0.5</PsychicSensitivity>
+			<ResearchSpeed>0.75</ResearchSpeed>
+			<RestRateMultiplier>1.2</RestRateMultiplier>
+			<SmoothingSpeed>2.0</SmoothingSpeed>
+			<ToxicResistance>0.75</ToxicResistance>
+			<TradePriceImprovement>0.05</TradePriceImprovement>
+			<TrapSpringChance>-0.5</TrapSpringChance>
+			<VacuumResistance>0.60</VacuumResistance>
+			<WorkSpeedGlobal>0.5</WorkSpeedGlobal>
+			<StaggerDurationFactor>-0.8</StaggerDurationFactor>
+        </statOffsets>
+        <statOffsets>
         </statOffsets>
 		<makeImmuneTo>
 			<li>GutWorms</li>
@@ -42,25 +66,31 @@
 			<li>FibrousMechanites</li> 
 		</makeImmuneTo>
         <statFactors>
-            <ImmunityGainSpeed>1.75</ImmunityGainSpeed>
-            <InjuryHealingFactor>2</InjuryHealingFactor>
-            <RestFallRateFactor>0.8</RestFallRateFactor>
-            <LifespanFactor>6</LifespanFactor>
-			<MeleeDamageFactor>1.75</MeleeDamageFactor>
-			<IncomingDamageFactor>0.7</IncomingDamageFactor>
         </statFactors>
         <capMods>
-            <li>
-                <capacity>Consciousness</capacity>
-                <offset>0.1</offset>
-            </li>
-            <li>
-				<capacity>Manipulation</capacity>
-				<offset>0.5</offset>
+			<li>
+				<capacity>Consciousness</capacity>
+				<offset>0.1</offset>
 			</li>
 			<li>
-				<capacity>Moving</capacity>
-				<offset>0.1</offset>
+				<capacity>Manipulation</capacity>
+				<offset>0.15</offset>
+			</li>
+			<li>
+				<capacity>Talking</capacity>
+				<offset>0.15</offset>
+			</li>
+			<li>
+			<capacity>Sight</capacity>
+			<offset>0.2</offset>
+			</li>
+			<li>
+			<capacity>Hearing</capacity>
+			<offset>0.2</offset>
+			</li>
+			<li>
+			<capacity>BloodFiltration</capacity>
+			<offset>0.15</offset>
 			</li>
         </capMods>
     </GeneDef>

@@ -21,45 +21,70 @@
         <ignoreDarkness>true</ignoreDarkness>
         <painFactor>0.9</painFactor>
         <statOffsets>
-            <MoveSpeed>1.5</MoveSpeed>
-			<WorkSpeedGlobal>0.5</WorkSpeedGlobal>
-			<GeneralLaborSpeed>0.5</GeneralLaborSpeed>
-			<AimingDelayFactor>-.5</AimingDelayFactor>
-			<TrapSpringChance>-1</TrapSpringChance>
-			<ResearchSpeed>1</ResearchSpeed>
-            <GlobalLearningFactor>0.5</GlobalLearningFactor>
-            <PsychicSensitivity>1</PsychicSensitivity>
-            <MeditationFocusGain>5</MeditationFocusGain>
-            <PsychicEntropyRecoveryRate>10</PsychicEntropyRecoveryRate>
-            <PawnBeauty>2</PawnBeauty>
-            <ToxicResistance>0.25</ToxicResistance>
-            <VacuumResistance>0.25</VacuumResistance>
-            <VPE_PsyfocusCostFactor MayRequire="vanillaexpanded.vpsycastse">-0.5</VPE_PsyfocusCostFactor>
-            <VPE_PsychicEntropyMinimum MayRequire="vanillaexpanded.vpsycastse">-0.5</VPE_PsychicEntropyMinimum>
+            <AimingDelayFactor>-0.2</AimingDelayFactor> <!-- Adds percent to base 100 -->
+            <AnimalsLearningFactor>0.1</AnimalsLearningFactor> <!-- Adds percent to base 100 -->
+            <CaravanBonusSpeedFactor>0.1</CaravanBonusSpeedFactor> <!-- Adds percent to base 100 -->
+            <CarryingCapacity>10</CarryingCapacity> <!-- Adds number to base 75 -->
+            <ConstructionSpeed>0.1</ConstructionSpeed> <!-- Adds percent to base 100 -->
+            <EntityStudyRate>1.25</EntityStudyRate> <!-- Adds percent to base 100 -->
+            <ForagedNutritionPerDay>0.25</ForagedNutritionPerDay> <!-- Adds number to base 0.45 -->
+            <GeneralLaborSpeed>0.1</GeneralLaborSpeed> <!-- Adds percent to base 100 -->
+            <GlobalLearningFactor>0.1</GlobalLearningFactor> <!-- Adds percent to base 100 -->
+            <HackingSpeed>1.25</HackingSpeed> <!-- Adds percent to base 100 -->
+            <HackingStealth>1.25</HackingStealth> <!-- Adds number to base 100 -->
+            <HuntingStealth>0.1</HuntingStealth> <!-- Adds percent to base 100 -->
+            <IncomingDamageFactor>-0.1</IncomingDamageFactor> <!-- Adds percent to base 100 -->
+            <LearningRateFactor>0.1</LearningRateFactor> <!-- Adds percent to base 100 -->
+            <LifespanFactor>24</LifespanFactor>  <!-- Adds percent to base 100 -->
+            <MeleeDodgeChance>1</MeleeDodgeChance> <!-- Adds number to base number -->
+            <MeditationFocusGain>4.5</MeditationFocusGain> <!-- Adds percent to base 50 -->
+            <MentalBreakThreshold>-0.05</MentalBreakThreshold> <!-- Adds percent to base 35 -->
+            <MoveSpeed>1.15</MoveSpeed> <!-- Adds number to base 4.60 -->
+            <PawnBeauty>2</PawnBeauty> <!-- Adds number to base 0 -->
+            <PilotingAbility>1.25</PilotingAbility> <!-- Adds percent to base 100 -->
+            <PsychicEntropyGain>-0.5</PsychicEntropyGain> <!-- Adds number to base 100 -->
+            <PsychicEntropyRecoveryRate>2</PsychicEntropyRecoveryRate> 
+            <PsychicSensitivity>1</PsychicSensitivity> <!-- Adds percent to base 100 -->
+            <ReadingSpeed>1.1</ReadingSpeed> <!-- Adds percent to base 100 -->
+            <ResearchSpeed>0.5</ResearchSpeed> <!-- Adds percent to base 100 -->
+            <RestRateMultiplier>0.50</RestRateMultiplier> <!-- Adds percent to base 100 -->
+            <ShootingAccuracyFactor_Long>0.25</ShootingAccuracyFactor_Long> <!-- Adds percent to base 100 -->
+            <ShootingAccuracyFactor_Medium>0.1</ShootingAccuracyFactor_Medium> <!-- Adds percent to base 100 -->
+            <StudyEfficiency>0.5</StudyEfficiency> <!-- Adds percent to base 100 -->
+            <TameAnimalChance>0.1</TameAnimalChance> <!-- Adds percent to base 100 -->
+            <TrainAnimalChance>0.1</TrainAnimalChance> <!-- Adds percent to base 100 -->
+            <VPE_PsyfocusCostFactor MayRequire="vanillaexpanded.vpsycastse">-0.25</VPE_PsyfocusCostFactor> <!-- Adds percent to base 100 -->
+            <VPE_PsychicEntropyMinimum MayRequire="vanillaexpanded.vpsycastse">1</VPE_PsychicEntropyMinimum>
+            <WorkSpeedGlobal>0.1</WorkSpeedGlobal> <!-- Adds percent to base 100 -->
         </statOffsets>
         <statFactors>
-            <ImmunityGainSpeed>1.1</ImmunityGainSpeed>
-            <InjuryHealingFactor>1.5</InjuryHealingFactor>
-            <RestFallRateFactor>0.4</RestFallRateFactor>
-            <LifespanFactor>8</LifespanFactor>
-            <IncomingDamageFactor>0.9</IncomingDamageFactor>
-            <ShootingAccuracyFactor_Long>1.25</ShootingAccuracyFactor_Long>
-            <ShootingAccuracyFactor_Medium>1.5</ShootingAccuracyFactor_Medium>
         </statFactors>
         <capMods>
             <li>
                 <capacity>Consciousness</capacity>
-                <offset>0.5</offset>
+                <offset>0.10</offset>
+            </li>
+            <li>
+                <capacity>Hearing</capacity>
+                <offset>0.10</offset>
             </li>
             <li>
 				<capacity>Manipulation</capacity>
-				<offset>0.25</offset>
+				<offset>0.1</offset>
 			</li>
 			<li>
 				<capacity>Moving</capacity>
-				<offset>0.25</offset>
+				<offset>0.1</offset>
 			</li>
+            <li>
+                <capacity>Sight</capacity>
+                <offset>0.25</offset>
+            </li>
         </capMods>
+        <makeImmuneTo>
+            <li>FibrousMechanites</li>
+            <li>BloodRot</li>
+        </makeImmuneTo>
     </GeneDef>
 
 </Defs>
